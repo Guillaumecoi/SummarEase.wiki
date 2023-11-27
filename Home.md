@@ -1,4 +1,4 @@
 Welcome to the SummarEase wiki!
 
-## pages
+## Page's
 [Persona's](https://github.com/Guillaumecoi/SummarEase/wiki/Persona's)
